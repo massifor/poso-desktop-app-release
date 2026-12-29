@@ -39,13 +39,13 @@ POSO 是一款桌面端 AI 内容创作与发布应用：Tauri 2 外壳、Next.j
 
 | 平台 | 架构 | 版本 | 安装包 |
 | --- | --- | --- | --- |
-| macOS | Apple Silicon（arm64） | 0.1.17 | [POSO_0.1.17_aarch64.dmg](https://github.com/massifor/poso-desktop-app-release/releases/latest/download/POSO_0.1.17_aarch64.dmg) |
+| macOS | Apple Silicon（arm64） | 0.1.17 | [POSO_aarch64.dmg](https://github.com/massifor/poso-desktop-app-release/releases/latest/download/POSO_aarch64.dmg) |
 
 > 当前仓库仅包含 macOS Apple Silicon 安装包；Windows、Linux 与 Intel Mac 安装包待对应平台构建完成后补充。
 
 ### 安装说明（macOS）
 
-1. 打开 `POSO_0.1.17_aarch64.dmg`，将 `POSO.app` 拖入「应用程序」。
+1. 打开 `POSO_aarch64.dmg`，将 `POSO.app` 拖入「应用程序」。
 2. 首次启动如提示无法验证开发者，请在「系统设置 → 隐私与安全性」中放行。
 
 ## 校验
@@ -53,7 +53,7 @@ POSO 是一款桌面端 AI 内容创作与发布应用：Tauri 2 外壳、Next.j
 全部安装包的平台、版本、文件名与哈希统一记录在 [version.json](version.json) 中。下载后可校验 SHA-256：
 
 ```bash
-shasum -a 256 POSO_0.1.17_aarch64.dmg
+shasum -a 256 POSO_aarch64.dmg
 ```
 
 `version.json` 字段说明：
@@ -64,7 +64,7 @@ shasum -a 256 POSO_0.1.17_aarch64.dmg
 | `platforms[].platform` | 平台标识，如 `macos` / `windows` / `linux` |
 | `platforms[].arch` | 架构标识，如 `arm64` / `x64` |
 | `platforms[].version` | 安装包对应的版本号 |
-| `platforms[].filename` | 安装包文件名，对应 `release/` 下的文件 |
+| `platforms[].filename` | 不含版本号的稳定安装包文件名，对应 `release/` 下的文件；`/releases/latest/download/<文件名>` 跨版本保持不变 |
 | `platforms[].hash` | 文件哈希，格式为 `算法:十六进制值`（当前为 `sha256`） |
 | `platforms[].size` | 文件字节数 |
 

@@ -7,7 +7,7 @@
       "platform": "macos",
       "arch": "arm64",
       "version": "0.1.17",
-      "filename": "POSO_0.1.17_aarch64.dmg",
+      "filename": "POSO_aarch64.dmg",
       "hash": "sha256:aab9869da63d9ea14d69e15d5e424dd1926427c70dbdadbade303e65943c8ac7",
       "size": 120110825
     }

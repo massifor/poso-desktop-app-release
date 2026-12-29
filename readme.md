@@ -39,13 +39,13 @@ See [Releases](https://github.com/massifor/poso-desktop-app-release/releases) fo
 
 | Platform | Architecture | Version | Installer |
 | --- | --- | --- | --- |
-| macOS | Apple Silicon (arm64) | 0.1.17 | [POSO_0.1.17_aarch64.dmg](https://github.com/massifor/poso-desktop-app-release/releases/latest/download/POSO_0.1.17_aarch64.dmg) |
+| macOS | Apple Silicon (arm64) | 0.1.17 | [POSO_aarch64.dmg](https://github.com/massifor/poso-desktop-app-release/releases/latest/download/POSO_aarch64.dmg) |
 
 > This repository currently provides only the macOS Apple Silicon installer. Windows, Linux, and Intel Mac installers will be added once the corresponding platform builds are available.
 
 ### Installation (macOS)
 
-1. Open `POSO_0.1.17_aarch64.dmg` and drag `POSO.app` into Applications.
+1. Open `POSO_aarch64.dmg` and drag `POSO.app` into Applications.
 2. If macOS reports that the developer cannot be verified on first launch, allow it under System Settings → Privacy & Security.
 
 ## Verification
@@ -53,7 +53,7 @@ See [Releases](https://github.com/massifor/poso-desktop-app-release/releases) fo
 Platform, version, filename, and hash for every installer are recorded in [version.json](version.json). Verify the SHA-256 after downloading:
 
 ```bash
-shasum -a 256 POSO_0.1.17_aarch64.dmg
+shasum -a 256 POSO_aarch64.dmg
 ```
 
 `version.json` fields:
@@ -64,7 +64,7 @@ shasum -a 256 POSO_0.1.17_aarch64.dmg
 | `platforms[].platform` | Platform identifier, such as `macos` / `windows` / `linux` |
 | `platforms[].arch` | Architecture identifier, such as `arm64` / `x64` |
 | `platforms[].version` | Version of the installer |
-| `platforms[].filename` | Installer filename, matching the file under `release/` |
+| `platforms[].filename` | Stable installer filename without version, matching the file under `release/`; `/releases/latest/download/<filename>` never changes across releases |
 | `platforms[].hash` | File hash in `algorithm:hex` format (currently `sha256`) |
 | `platforms[].size` | File size in bytes |
 
